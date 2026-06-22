@@ -1,0 +1,22 @@
+# API keys — never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model artifacts (downloaded from Colab; keep outputs, not the model dir)
+takemeter-model/
+*.safetensors
+*.bin
+
+# macOS
+.DS_Store
+
+# Intermediate collection artifacts (keep the final dataset + raw candidates)
+data/labeled_prelim.csv
